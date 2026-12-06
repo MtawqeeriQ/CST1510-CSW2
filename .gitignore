@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Secrets - never commit these
+*.env
+.streamlit/secrets.toml
+
+# Local databases
+*.db
+
+# Real user data (hashed passwords stay on this computer only)
+DATA/users.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Test cache
+.pytest_cache/
+
+# Streamlit practice files
+practice/
+
+# Week 10 machine learning materials (not part of this coursework)
+Week 10 - Machine Learning I/
